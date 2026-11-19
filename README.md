@@ -18,8 +18,7 @@ In standard C, raw `goto` statements can easily become confusing because the sam
 - **Memory-Leak Tested:** Verified with Valgrind (`0 errors from 0 contexts`).
 
 ## Note
-This library was born mainly as a personal project and to understand how libraries work.
-Usually for professional purposes you might want to use the goto implemented function rather than this library.
+This library was created as a learning project to explore preprocessor macros, header-only library design, and safe memory cleanup patterns in C (as a structured alternative to raw goto statements)
 
 ## Installation
 
