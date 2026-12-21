@@ -58,7 +58,7 @@ int main(void) {
 
     int attempts = 0;
 
-    // 1. Backward jump (Retry loop)
+    // 1. Backward jump 
     checkpoint(retry_block);
     attempts++;
     printf("Connection attempt %d...\n", attempts);
@@ -67,7 +67,7 @@ int main(void) {
         go_back(retry_block);
     }
 
-    // 2. Forward jump (Centralized memory cleanup)
+    // 2. Forward jump
     int simulated_error = 1;
     if (simulated_error) {
         printf("ERROR DETECTED: jumping to cleanup.\n");
